@@ -1,0 +1,8 @@
+Dataset: Wine Quality (red wine subset), UCI Machine Learning Repository.
+Creators: Paulo Cortez, Antonio Cerdeira, Fernando Almeida, Telmo Matos, Jose Reis (2009).
+Source: https://archive.ics.uci.edu/dataset/186/wine+quality
+Original CSV: https://archive.ics.uci.edu/ml/machine-learning-databases/wine-quality/winequality-red.csv
+License: Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/
+Citation: Cortez et al. (2009). Modeling wine preferences by data mining from physicochemical properties. Decision Support Systems 47(4), 547-553. https://doi.org/10.1016/j.dss.2009.05.016
+Changes: removed 240 exact duplicate rows (all 12 columns), retaining the first occurrence in source order; converted semicolon-separated CSV to comma-separated CSV. No label transformations. 1599 original rows -> 1359 rows; 11 numeric inputs; quality label takes values 3,4,5,6,7,8. No missing values.
+SHA-256 of winequality_red_clean.csv: 29bc2104c4ce374b7e29272d6a01ee724a795e81142721228fb5e4062973346a
